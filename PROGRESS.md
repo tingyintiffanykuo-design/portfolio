@@ -1,10 +1,12 @@
 # Progress
 
-_Last updated: Nov 15, 2026_
+_Last updated: Dec 5, 2026_
 
 ## Current focus
 
-**Design systems case study** (BenQ + Trend Micro), for the Amazon Robotics Sr. Product Designer application (`jobs/amazon-robotics-sr-product-designer.md`). Working notes: `case-studies/design-systems/notes.md`. Deck outline (v2, kept as reference): `case-studies/design-systems/deck-outline.md`. **Working rewrite:** `case-studies/design-systems/deck-rewrite.md`.
+**Dec 5, 2026: switched to the portfolio website, starting with the DMS case study.** The design systems deck is paused. Where it stopped: `DS_DECK_PHASE1.md` section 5; resume at confirming the two slide 9 reasons. DMS plan: `portfolio-spec.md` sections 8, 9, and 11.
+
+**Paused: design systems deck.** **Design systems case study** (BenQ + Trend Micro), for the Amazon Robotics Sr. Product Designer application (`jobs/amazon-robotics-sr-product-designer.md`). Working notes: `case-studies/design-systems/notes.md`. Deck outline (v2, kept as reference): `case-studies/design-systems/deck-outline.md`. **Working rewrite:** `case-studies/design-systems/deck-rewrite.md`.
 
 Order: (1) interview slide deck, which is the priority and must be thorough; (2) 1-page web version; (3) full case study.
 
@@ -41,6 +43,7 @@ Status: BenQ facts collected and the BenQ Figma files reviewed. Trend Micro audi
 | Nov 9, 2026 | Merge Trend Micro context and goal/scope into one slide with a three-layer diagram; drop the audit transition line | Owner review of slides 1-14 |
 | Nov 11, 2026 | Deck style: IBM Plex Sans + Plex Mono; ink/paper palette with one orange accent; stacked-bars motif echoing the three-layer model | Claude's design call; owner can change it |
 | Nov 11, 2026 | Figma tools run without permission prompts (`.claude/settings.json`) | Owner request |
+| Dec 5, 2026 | Pause the deck; work on the portfolio website, DMS first | Owner's choice |
 | Oct 30, 2026 | Redraw internal Figma artifacts in English for the deck rather than screenshot them | Files are internal and in Chinese; spec requirement 7 |
 
 ## Parked (resume later)
