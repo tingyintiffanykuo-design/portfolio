@@ -14,6 +14,10 @@ Page: https://tiffanytykuo.webflow.io/work/benq-dms. Plan and earlier facts: `po
 5. **Scoping:** the PM scoped the project. The owner and the other UX designer gave feedback and helped the PM prioritize features.
    (Spec Q5, the owner's part in the design system, is answered in `DS_DECK_PHASE1.md` slide 14.)
 
-## Open
+## Resolved
 
-- [ASK] Two setting types: decided before the usability test (from PM scenarios, answer 3) or after it (spec 8.4 says the split was the change that came out of testing)? Possibly both: the types existed, and testing showed how they relate wasn't clear.
+- **Two setting types (Dec 5):** the split came out of the usability test (spec 8.4 is right). The PM's user scenarios (answer 3) shaped how the two types were defined. The change was the team's; the page can describe it without naming who (no "I").
+
+## At a glance
+
+Dec 5: Claude's first draft was too long (owner). Shorter version in progress.
